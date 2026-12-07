@@ -20,17 +20,17 @@
 ---
 include:
 
-  - board: rp2040_zero
+  - board: rpi_pico
     shield: parallelogramas
 
 ## To build with ZMK Studio support, uncomment the following block
 ## by removing the leading '#' from each line.
 
-  - board: rp2040_zero
+  - board: rpi_pico
     shield: parallelogramas
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: parallelogramas_with_studio
 
-  - board: rp2040_zero
+  - board: rpi_pico
     shield: settings_reset

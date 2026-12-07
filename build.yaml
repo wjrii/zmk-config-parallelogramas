@@ -20,17 +20,17 @@
 ---
 include:
 
-  - board: waveshare_rp2040_zero
+  - board: rp2040_zero
     shield: parallelogramas
 
 ## To build with ZMK Studio support, uncomment the following block
 ## by removing the leading '#' from each line.
 
-  - board: waveshare_rp2040_zero
+  - board: rp2040_zero
     shield: parallelogramas
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: parallelogramas_with_studio
 
-  - board: waveshare_rp2040_zero
+  - board: rp2040_zero
     shield: settings_reset

@@ -1,0 +1,2 @@
+config SHIELD_PARALLELOGRAMAS
+    def_bool $(shields_list_contains,parallelogramas)

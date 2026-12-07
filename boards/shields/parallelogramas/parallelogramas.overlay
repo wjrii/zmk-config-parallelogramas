@@ -14,7 +14,7 @@
             , <&pico_header 26 GPIO_ACTIVE_HIGH>
             , <&pico_header 27 GPIO_ACTIVE_HIGH>
             , <&pico_header 28 GPIO_ACTIVE_HIGH>
-            , <&pico_header 0 GPIO_ACTIVE_HIGH>
+            , <&pico_header 29 GPIO_ACTIVE_HIGH>
             ;
 
         row-gpios
